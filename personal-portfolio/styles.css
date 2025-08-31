@@ -1,0 +1,58 @@
+body{
+    background-color: #5a3a26;
+
+}
+
+h1{
+    color: #c6a490;
+    text-align: center;
+    vertical-align: middle;
+}
+
+#welcome-section{
+    background-color: #6486ad;
+    padding: 20px;
+    margin: 20px;
+    height: 300px;
+}
+
+#welcome-section p{
+    font-size: 20px;
+    text-align: center;
+    
+}
+
+#projects{
+    background-color: #2d345d;
+    padding: 20px;
+    margin: 20px;
+    height: 300px;
+}
+
+.project-tile{
+    color: #d9be7f;
+    font-size: 30px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+a{
+    color: #d9be7f;
+    text-align: center;
+    padding: 20px;
+}
+
+#navbar{
+    position: fixed;
+    top: 0;
+    right: 0;
+}
+
+@media(width:200px){
+    #navbar{
+        position: fixed;
+        top: 0;
+        right: 0;
+    }
+
+}

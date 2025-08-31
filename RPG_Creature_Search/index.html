@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="script.js"></script>
+    <title>Creature</title>
+</head>
+<body>
+    <br/>
+    <br/>
+    <div class="text">Search for Creature Name or ID:
+        <input type="text" id="search-input" required/>
+    </div>
+    <button id="search-button" onclick="search()">Search</button>
+
+    <br/>
+    <br/>
+    <div class="nameColumn">
+        <div id="creature-name"></div>
+        <div id="creature-id"></div>
+        <br/>
+        <div id="weight"></div>
+        <div id="height"></div>
+        <div id="types"></div>
+        <div id="special-name"></div>
+        <div id="special-description"></div>
+    </div>
+
+    <table>
+        <tr>
+            <td class="header">Base</td>
+            <td class="header">Stats</td>
+        </tr>
+        <tb>
+            <tr>
+                <td>HP:</td>
+                <td><p id="hp"></p></td>
+            </tr>
+            <tr>
+                <td>Attack:</td>
+                <td><p id="attack"></p></td>
+            </tr>
+            <tr>
+                <td>Defense:</td>
+                <td><p id="defense"></p></td>
+            </tr>
+            <tr>
+                <td>Sp.Attack:</td>
+                <td><p id="special-attack"></p></td>
+            </tr>            
+            <tr>
+                <td>Sp.Defense:</td>
+                <td><p id="special-defense"></p></td>
+            </tr>
+            <tr>
+                <td>Speed:</td>
+                <td><p id="speed"></p></td>
+            </tr>
+        </tb>
+    </table>
+    
+</body>
+</html>

@@ -1,0 +1,25 @@
+#title{
+    color: rgb(45,36,31);
+    text-align: center;
+}
+
+#description{
+    color: rgb(97,78,82);
+    text-align: center;
+}
+
+p{
+    color: rgb(122,103,71);
+}
+
+form{
+    background-color: rgb(173,174,178);
+}
+
+body{
+    background-color: rgb(160,106,80);
+}
+
+.class{
+    margin:3px 3px 0 0 ;
+}

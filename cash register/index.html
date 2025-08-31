@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cash register</title>
+        <script type="text/javascript" src="script.js"></script>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body onload="showPrice()">
+
+        <h1>Free Code Camp</h1>
+        <br/>
+        <div class="top">
+            <p class="header">Cash Register Project</p>
+            <br/>
+            <p id="enter">Enter cash from customer:</p>
+            <br/>
+            <div id="change-due"></div>
+            <br/>
+            <input type="number" id="cash" min=1 />
+            <br/>
+            <button id="purchase-btn" onclick="purchase()">Purchase</button>
+        </div>
+        <span id="totalPrice">Total: $3.26</span>
+        <br/>
+        <br/>
+        <br/>
+        <div class="user">
+            <span>Change in drawer</span>
+            <span>Pennies: $<p id="pennies"></p></span>
+            <span>Nickels: $<p id="nickels"></p></span>
+            <span>Dimes: $<p id="dimes"></p></span>
+            <span>Quarters: $<p id="quarters"></p></span>
+            <span>Ones: $<p id="ones"></p></span>
+            <span>Fives: $<p id="fives"></p></span>
+            <span>Tens: $<p id="tens"></p></span>
+            <span>Twenties: $<p id="twenties"></p></span>
+            <span>Hundreds: $<p id="hundreds"></p></span>
+        </div>
+        
+    </body>
+</html>

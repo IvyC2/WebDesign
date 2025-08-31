@@ -1,0 +1,46 @@
+code{
+    background-color: rgb(225, 230, 225);
+    padding: 10px;
+    margin: 6px;
+}
+
+header{
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+#navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100vh;
+    background-color: rgb(242, 188, 188);
+    padding: 20px;
+    margin: 20px;
+    scroll-behavior: smooth;
+    
+}
+
+
+.main-section {
+    position: relative; /* 删除固定定位 */
+    left: 300px;
+    right: 50px;
+    padding: 20px;
+    margin: 20px auto; /* 自动居中 */
+    line-height: 1.8; /* 优化行距 */
+    font-size: 16px; /* 设置字体大小 */
+    max-width: 800px; /* 限制最大宽度 */
+    background-color: #f9f9f9; /* 可选，增加背景色 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 可选，增加视觉层次 */
+}
+
+@media(max-width:768px){
+    .nav-bar{
+        position: absolute;
+        height: auto;
+    }
+}

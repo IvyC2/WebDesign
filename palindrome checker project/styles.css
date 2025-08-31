@@ -1,0 +1,40 @@
+#check-btn{
+    background-color: #2B5275;
+    color: #FFFBDD;
+}
+
+body {
+    background-color: #D16650;
+
+}   
+
+.test{
+    background-color: #A69F55;
+    padding: 30px;
+    margin: 30px;
+    text-align: center;
+}
+
+#result{
+    background-color: #F1D395;
+    padding: 30px;
+    margin: 30px;
+    text-align: center;    
+    color: #2B5275;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+span{
+    color: #F1D395;
+    font-size: 35px;
+
+}
+
+.hint{
+    background-color: #A69F55;
+    padding: 30px;
+    margin: 30px;
+    text-align: center;
+    color: #F1D395; 
+}

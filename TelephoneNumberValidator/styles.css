@@ -1,0 +1,54 @@
+.title{
+    color: #6E6352;
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    margin: 50px;
+}
+
+body{
+    background-color: #ECE2C6;
+    font-family: 'Courier New', Courier, monospace;        
+
+}
+
+.main{
+    background-color:#D9CCAC;
+    border: 1px #6E6352;
+    border-style: dashed;
+    height: 100px;
+    text-align: center;
+    padding: 50px;
+}
+
+p{
+    color: #1F284C;
+    font-size: 25px;
+
+}
+
+input{
+    width: 80%;
+    height: 10px;
+    padding: 20px;  
+    color:#2D4472; 
+    font-size: 20px;
+
+
+}
+
+button{
+    background-color: #2D4472;
+    color: #D9CCAC;
+    font-size: 25px;
+
+}
+
+#results-div{
+    padding: 30px;
+    margin: 100px;
+    text-align: center;
+    color:#2D4472;     
+    font-size: 20px;
+
+}
